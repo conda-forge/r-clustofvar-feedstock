@@ -3,7 +3,7 @@
 
 package:
   name: r-clustofvar
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 259f1f37a26301f8182569a845e731885aa6c401e2af71fa747ed286f50794cf
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
